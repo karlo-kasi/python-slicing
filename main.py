@@ -34,13 +34,13 @@ Chiedi all'utente una parola e verifica se è un palindromo usando lo slicing.
 Esempi di palindromi: "anna", "radar", "osso"
 """
 
-"""parola_utente = input("Inserisci una parola: ")
+parola_utente = input("Inserisci una parola: ")
 
 if parola_utente[::-1].lower() == parola_utente.lower():
     print(f"La parola {parola_utente} è Palindroma!")
 else:
     print(f"La parola {parola_utente} NON è Palindroma!")    
-"""
+
 """
 
 🟡 LIVELLO INTERMEDIO
@@ -63,7 +63,7 @@ Input: "ciao come stai"
 Output: "oaic emoc iats"
 """
 
-"""
+
 frase_utente = input("Inserisci una frase: ")
 lista_parola = []
 parole = frase_utente.split()
@@ -76,7 +76,7 @@ print(" ".join(lista_parola))
 frase_utente = input("Inserisci una frase: ")
 parole_invertite = [parola[::-1] for parola in frase_utente.split()]
 print(" ".join(parole_invertite))
-"""
+
 
 """
 Esercizio 6: Primi e Ultimi N
